@@ -121,17 +121,17 @@ sudo snap install uwdiff                                                        
 
 ```mermaid
 flowchart LR
-    CADGIS["CAD/GIS (C/C++)"] --> RL["RunLogger<br/>Objective-C・GPSログ"]
+    CADGIS["CAD/GIS<br/>C/C++"] --> RL["RunLogger<br/>Objective-C<br/>GPS ログ"]
     CADGIS --> UW1995
-    RL --> GDE["GeoDiveExa<br/>C# / .NET MAUI・RTK-GNSS"]
-    GDE --> NAVI["視覚障害者向け歩行者ナビ（受託）<br/>画像認識＋音声操作・iOS"]
-    GDE --> TEST["runlogger / RunLoggerSWUI<br/>AI機能テスト（Flutter / SwiftUI）"]
-    TEST --> SWIFT["JP-GeoConverter Pro / JP-GeoPrism<br/>Swift"]
-    UW1995["UwView 1995<br/>C++・大容量テキストビューア（Vector 公開）"] --> UW2026["UwView 2026<br/>C# / Avalonia・全面再構築（Vector公開）"]
-    UW2026 --> UWPRO["UwVGrep（旧 UwView Pro）<br/>C#・高速版・MCP 付き（Polarで発売中）"]
-    UW2026 --> UVD["UwDiff<br/>C# / Avalonia・比較ツール（2026-10 公開）"]
-    UVD --> UVC["UwVCmp<br/>C#・UwDiff の上位版・MCP 付き（Polarで発売中）"]
-    SWIFT --> UGC["UwGCnv<br/>C# / Avalonia・JP-GeoConverter Pro のパソコン版・MCP 付き（Polarで発売中）"]
+    RL --> GDE["GeoDiveExa<br/>C# / .NET MAUI<br/>RTK-GNSS"]
+    GDE --> NAVI["歩行者ナビ<br/>視覚障害者向け<br/>受託・iOS"]
+    GDE --> TEST["runlogger<br/>RunLoggerSWUI<br/>AI 機能テスト"]
+    TEST --> SWIFT["JP-GeoConverter Pro<br/>JP-GeoPrism<br/>Swift"]
+    SWIFT --> UGC["UwGCnv<br/>パソコン版<br/>C# / Avalonia<br/>MCP 付き"]
+    UW1995["UwView 1995<br/>C++<br/>Vector 公開"] --> UW2026["UwView 2026<br/>C# / Avalonia<br/>全面再構築"]
+    UW2026 --> UWPRO["UwVGrep<br/>旧 UwView Pro<br/>高速版・MCP 付き"]
+    UW2026 --> UVD["UwDiff<br/>C# / Avalonia<br/>比較ツール"]
+    UVD --> UVC["UwVCmp<br/>UwDiff の上位版<br/>MCP 付き"]
 ```
 
 RunLogger（GPS ログ）を土台に **GeoDiveExa**（C#）を開発。その後、受託で**視覚障害者向けの歩行者ナビ**（目の代わりに *画像認識*、操作は *音声* で行う iOS アプリ）を開発しました。さらに **AI 機能の検証**として runlogger / RunLoggerSWUI を試作し、その知見を活かして Swift で **JP-GeoConverter Pro / JP-GeoPrism** を作り込み、さらに JP-GeoConverter Pro のパソコン版 **UwGCnv**（Windows・macOS・Linux・計算部分は iPhone 版と同じ）を出しました。
