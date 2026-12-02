@@ -55,6 +55,12 @@ A family of apps specialized for Japan's geodetic systems, supporting fieldwork 
 
 > **JP-GeoConverter Pro** and **JP-GeoPrism** share **GeoCoreJP** (a Swift Package), the coordinate-conversion engine extracted from GeoDiveExa.
 
+### Surveying and geodesy (Windows, macOS, Linux)
+
+| App | CLI | What it does | Get it |
+| --- | --- | --- | --- |
+| **[UwGCnv](https://tech.y42u.net/uwgcnv/)** | `ugc` | The desktop version of JP-GeoConverter Pro (same calculation core as the iPhone app). Converts Japanese datums and coordinate systems (reads 18 file formats, writes 13), measures distances and areas, and looks up the geoid height and earthquake corrections at a point. GUI, CLI and MCP for AI tools (`ugc mcp`) | [Product page](https://tech.y42u.net/uwgcnv/) (Japanese; trial available) |
+
 ---
 
 ## 📚 Kindle books (now on sale)
@@ -119,9 +125,11 @@ flowchart LR
     UW1995["UwView 1995<br/>C++ · large text viewer (published on Vector)"] --> UW2026["UwView 2026<br/>C# / Avalonia · full rebuild (published on Vector)"]
     UW2026 --> UWPRO["UwVGrep (formerly UwView Pro)<br/>C# · high-speed edition with MCP (available now on Polar)"]
     UW2026 --> UVD["UwDiff<br/>C# / Avalonia · comparison tool (released 2026-10)"]
+    UVD --> UVC["UwVCmp<br/>C# · step-up from UwDiff, with MCP (available now on Polar)"]
+    SWIFT --> UGC["UwGCnv<br/>C# / Avalonia · desktop version of JP-GeoConverter Pro, with MCP (available now on Polar)"]
 ```
 
-Starting from RunLogger (GPS logging), I built **GeoDiveExa** (C#). I then developed, under contract, a **pedestrian navigation app for the visually impaired** (an iOS app that uses *image recognition* as a substitute for sight and *voice* for control). As an **AI feature study** I prototyped runlogger / RunLoggerSWUI, and applied what I learned to build **JP-GeoConverter Pro / JP-GeoPrism** in Swift.
+Starting from RunLogger (GPS logging), I built **GeoDiveExa** (C#). I then developed, under contract, a **pedestrian navigation app for the visually impaired** (an iOS app that uses *image recognition* as a substitute for sight and *voice* for control). As an **AI feature study** I prototyped runlogger / RunLoggerSWUI, and applied what I learned to build **JP-GeoConverter Pro / JP-GeoPrism** in Swift, followed by **UwGCnv**, the desktop version of JP-GeoConverter Pro (Windows, macOS, Linux; same calculation core as the iPhone app).
 
 **UwView** has a separate origin: a large text viewer I first wrote in **C++** in 1995 (published on Japan's "Vector" archive), fully rebuilt in **C# / Avalonia** in 2026, and now extended into the high-speed **UwVGrep** (formerly UwView Pro), the sister comparison tool **UwDiff** and its step-up **UwVCmp**.
 

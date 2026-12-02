@@ -56,6 +56,12 @@ sudo snap install uwdiff                                                        
 
 > **JP-GeoConverter Pro** と **JP-GeoPrism** は、GeoDiveExa から抽出した座標変換エンジン **GeoCoreJP**（Swift Package）を共有しています。
 
+### 測量・測地（Windows・macOS・Linux）
+
+| アプリ | CLI | 内容 | 入手 |
+| --- | --- | --- | --- |
+| **[UwGCnv](https://tech.y42u.net/uwgcnv/)** | `ugc` | JP-GeoConverter Pro のパソコン版（計算部分は iPhone 版と同じ）。日本の測地系・座標系の変換（18 形式を読み 13 形式に書き出し）、2 点の距離・面積、地点のジオイド高・地震の補正量。画面・CLI・AI から使える MCP（`ugc mcp`）付き | [製品ページ](https://tech.y42u.net/uwgcnv/)（試用あり） |
+
 ---
 
 ## 📚 Kindle本（発売中）
@@ -124,9 +130,11 @@ flowchart LR
     UW1995["UwView 1995<br/>C++・大容量テキストビューア（Vector 公開）"] --> UW2026["UwView 2026<br/>C# / Avalonia・全面再構築（Vector公開）"]
     UW2026 --> UWPRO["UwVGrep（旧 UwView Pro）<br/>C#・高速版・MCP 付き（Polarで発売中）"]
     UW2026 --> UVD["UwDiff<br/>C# / Avalonia・比較ツール（2026-10 公開）"]
+    UVD --> UVC["UwVCmp<br/>C#・UwDiff の上位版・MCP 付き（Polarで発売中）"]
+    SWIFT --> UGC["UwGCnv<br/>C# / Avalonia・JP-GeoConverter Pro のパソコン版・MCP 付き（Polarで発売中）"]
 ```
 
-RunLogger（GPS ログ）を土台に **GeoDiveExa**（C#）を開発。その後、受託で**視覚障害者向けの歩行者ナビ**（目の代わりに *画像認識*、操作は *音声* で行う iOS アプリ）を開発しました。さらに **AI 機能の検証**として runlogger / RunLoggerSWUI を試作し、その知見を活かして Swift で **JP-GeoConverter Pro / JP-GeoPrism** を作り込みました。
+RunLogger（GPS ログ）を土台に **GeoDiveExa**（C#）を開発。その後、受託で**視覚障害者向けの歩行者ナビ**（目の代わりに *画像認識*、操作は *音声* で行う iOS アプリ）を開発しました。さらに **AI 機能の検証**として runlogger / RunLoggerSWUI を試作し、その知見を活かして Swift で **JP-GeoConverter Pro / JP-GeoPrism** を作り込み、さらに JP-GeoConverter Pro のパソコン版 **UwGCnv**（Windows・macOS・Linux・計算部分は iPhone 版と同じ）を出しました。
 
 **UwView** は源流が異なります。1995 年に **C++** で作った大容量テキストビューア（Vector で公開）を、2026 年に **C# / Avalonia** で全面再構築し、さらに高速版 **UwVGrep**（旧 UwView Pro）、2つのファイルを比べる姉妹ツール **UwDiff** とその上位版 **UwVCmp** へと広げています。
 
