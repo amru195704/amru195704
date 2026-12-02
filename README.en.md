@@ -28,7 +28,8 @@
 | App | CLI | What it does | Get it |
 | --- | --- | --- | --- |
 | **[UwView](https://github.com/amru195704/UwView)** | `uvf` | A viewer for opening and searching huge logs and text. Search from the CLI and send the hits straight to the window with `-open`. Also searches inside 7 compression formats (gz, bz2, xz, lzma, zst, lz4, br) and the text of Word, Excel and PDF files | [Releases](https://github.com/amru195704/UwView/releases/latest) · Homebrew · Scoop · Snap · [try it in the browser](https://amru195704.github.io/UwView/) |
-| **[UwView Pro](https://uvp.y42u.net/en/pro-en/)** | `uvp` | The paid edition of UwView. It saves an index (`.uwvz`), so from the second time on files open instantly and searches are faster; keep originals at about 1/9 the size and still read them. Editing via the Edit Upgrade | [Product page](https://uvp.y42u.net/en/pro-en/) (14-day trial) |
+| **[UwVGrep](https://uvp.y42u.net/en/pro-en/)** (formerly UwView Pro) | `uvg` | The paid edition of UwView (formerly UwView Pro; `uvp` still works). It saves an index (`.uwvz`), so from the second time on files open instantly and searches are faster; keep originals at about 1/9 the size and still read them. Editing via the Edit Upgrade. With MCP for AI tools (`uvg mcp`) | [Product page](https://uvp.y42u.net/en/pro-en/) · [Download](https://uvp.y42u.net/en/download-en/) (7-day trial) |
+| **[UwVCmp](https://tech.y42u.net/uwvcmp/)** | `uvc` | The step up from UwDiff: compares indexes (`.uwvz`) as they are and saves the result so you can ask it again and again. With MCP for AI tools (`uvc mcp`) | [Product page](https://tech.y42u.net/uwvcmp/) (Japanese; 7-day trial) |
 | **[UwDiff](https://github.com/amru195704/UwDiff)** | `uvd` | Compares two files or two folders: text, CSV/TSV/Excel matched by key columns (row order may differ), compressed files, and the text of Word/Excel/PDF; UTF-8, Shift-JIS, EUC-JP and UTF-16 | [Releases](https://github.com/amru195704/UwDiff/releases/latest) · Homebrew · Scoop · Snap · [Overview](https://uvp.y42u.net/en/uwdiff-en/) |
 
 ```bash
@@ -116,13 +117,13 @@ flowchart LR
     GDE --> TEST["runlogger / RunLoggerSWUI<br/>AI feature tests (Flutter / SwiftUI)"]
     TEST --> SWIFT["JP-GeoConverter Pro / JP-GeoPrism<br/>Swift"]
     UW1995["UwView 1995<br/>C++ · large text viewer (published on Vector)"] --> UW2026["UwView 2026<br/>C# / Avalonia · full rebuild (published on Vector)"]
-    UW2026 --> UWPRO["UwView Pro<br/>C# · high-speed edition (available now on Polar)"]
+    UW2026 --> UWPRO["UwVGrep (formerly UwView Pro)<br/>C# · high-speed edition with MCP (available now on Polar)"]
     UW2026 --> UVD["UwDiff<br/>C# / Avalonia · comparison tool (released 2026-10)"]
 ```
 
 Starting from RunLogger (GPS logging), I built **GeoDiveExa** (C#). I then developed, under contract, a **pedestrian navigation app for the visually impaired** (an iOS app that uses *image recognition* as a substitute for sight and *voice* for control). As an **AI feature study** I prototyped runlogger / RunLoggerSWUI, and applied what I learned to build **JP-GeoConverter Pro / JP-GeoPrism** in Swift.
 
-**UwView** has a separate origin: a large text viewer I first wrote in **C++** in 1995 (published on Japan's "Vector" archive), fully rebuilt in **C# / Avalonia** in 2026, and now extended into the high-speed **UwView Pro** and the sister comparison tool **UwDiff**.
+**UwView** has a separate origin: a large text viewer I first wrote in **C++** in 1995 (published on Japan's "Vector" archive), fully rebuilt in **C# / Avalonia** in 2026, and now extended into the high-speed **UwVGrep** (formerly UwView Pro), the sister comparison tool **UwDiff** and its step-up **UwVCmp**.
 
 ---
 

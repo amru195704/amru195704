@@ -29,7 +29,8 @@
 | アプリ | CLI | 内容 | 入手 |
 | --- | --- | --- | --- |
 | **[UwView](https://github.com/amru195704/UwView)** | `uvf` | 巨大なログ・テキストを開いて探すビューア。CLI で探し、`-open` で結果をそのまま画面へ。7 種類の圧縮ファイル（gz・bz2・xz・lzma・zst・lz4・br）や Word・Excel・PDF の中の文字も探せる | [Releases](https://github.com/amru195704/UwView/releases/latest) ・ Homebrew ・ Scoop ・ Snap ・ [ブラウザで試す](https://amru195704.github.io/UwView/) |
-| **[UwView Pro](https://uvp.y42u.net/pro/)** | `uvp` | UwView の有料版。索引（`.uwvz`）を保存して、2回目からは一瞬で開き、速く探す。元ファイルを約 1/9 の大きさで保管・閲覧。編集（Edit Upgrade）も | [製品ページ](https://uvp.y42u.net/pro/)（14日間の試用あり） |
+| **[UwVGrep](https://tech.y42u.net/uwvgrep/)**（旧 UwView Pro） | `uvg` | UwView の有料版（旧名 UwView Pro・`uvp` と打っても動く）。索引（`.uwvz`）を保存して、2回目からは一瞬で開き、速く探す。元ファイルを約 1/9 の大きさで保管・閲覧。編集（Edit Upgrade）も。AI から使える MCP（`uvg mcp`）付き | [製品ページ](https://tech.y42u.net/uwvgrep/) ・ [ダウンロード](https://uvp.y42u.net/download/)（7日間の試用あり） |
+| **[UwVCmp](https://tech.y42u.net/uwvcmp/)** | `uvc` | UwDiff の上位版。索引（`.uwvz`）のまま比べ、比較結果を保存して何度も聞ける。AI から使える MCP（`uvc mcp`）付き | [製品ページ](https://tech.y42u.net/uwvcmp/)（7日間の試用あり） |
 | **[UwDiff](https://github.com/amru195704/UwDiff)** | `uvd` | 2つのファイル・2つのフォルダを比べる。テキスト・CSV/TSV/Excel（キー列で照合、行の順番が違ってもよい）・圧縮ファイル・Word/Excel/PDF の文字、文字コードは UTF-8・Shift-JIS・EUC-JP・UTF-16 | [Releases](https://github.com/amru195704/UwDiff/releases/latest) ・ Homebrew ・ Scoop ・ Snap ・ [紹介ページ](https://uvp.y42u.net/uwdiff/) |
 
 ```bash
@@ -121,13 +122,13 @@ flowchart LR
     GDE --> TEST["runlogger / RunLoggerSWUI<br/>AI機能テスト（Flutter / SwiftUI）"]
     TEST --> SWIFT["JP-GeoConverter Pro / JP-GeoPrism<br/>Swift"]
     UW1995["UwView 1995<br/>C++・大容量テキストビューア（Vector 公開）"] --> UW2026["UwView 2026<br/>C# / Avalonia・全面再構築（Vector公開）"]
-    UW2026 --> UWPRO["UwView Pro<br/>C#・高速版（Polarで発売中）"]
+    UW2026 --> UWPRO["UwVGrep（旧 UwView Pro）<br/>C#・高速版・MCP 付き（Polarで発売中）"]
     UW2026 --> UVD["UwDiff<br/>C# / Avalonia・比較ツール（2026-10 公開）"]
 ```
 
 RunLogger（GPS ログ）を土台に **GeoDiveExa**（C#）を開発。その後、受託で**視覚障害者向けの歩行者ナビ**（目の代わりに *画像認識*、操作は *音声* で行う iOS アプリ）を開発しました。さらに **AI 機能の検証**として runlogger / RunLoggerSWUI を試作し、その知見を活かして Swift で **JP-GeoConverter Pro / JP-GeoPrism** を作り込みました。
 
-**UwView** は源流が異なります。1995 年に **C++** で作った大容量テキストビューア（Vector で公開）を、2026 年に **C# / Avalonia** で全面再構築し、さらに高速版 **UwView Pro**、2つのファイルを比べる姉妹ツール **UwDiff** へと広げています。
+**UwView** は源流が異なります。1995 年に **C++** で作った大容量テキストビューア（Vector で公開）を、2026 年に **C# / Avalonia** で全面再構築し、さらに高速版 **UwVGrep**（旧 UwView Pro）、2つのファイルを比べる姉妹ツール **UwDiff** とその上位版 **UwVCmp** へと広げています。
 
 ---
 
