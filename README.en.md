@@ -119,14 +119,14 @@ flowchart LR
     CADGIS["CAD/GIS<br/>C/C++"] --> RL["RunLogger<br/>Objective-C<br/>GPS logging"]
     CADGIS --> UW1995
     RL --> GDE["GeoDiveExa<br/>C# / .NET MAUI<br/>RTK-GNSS"]
-    GDE --> NAVI["Pedestrian nav<br/>for the visually<br/>impaired (contract)"]
+    GDE --> NAVI["Pedestrian nav<br/>for the visually<br/>impaired<br/>(contract)"]
     GDE --> TEST["runlogger<br/>RunLoggerSWUI<br/>AI feature tests"]
-    TEST --> SWIFT["JP-GeoConverter Pro<br/>JP-GeoPrism<br/>Swift"]
+    TEST --> SWIFT["JP-GeoConverter<br/>Pro<br/>JP-GeoPrism<br/>Swift"]
     SWIFT --> UGC["UwGCnv<br/>desktop version<br/>C# / Avalonia<br/>with MCP"]
     UW1995["UwView 1995<br/>C++<br/>on Vector"] --> UW2026["UwView 2026<br/>C# / Avalonia<br/>full rebuild"]
-    UW2026 --> UWPRO["UwVGrep<br/>formerly UwView Pro<br/>fast edition, MCP"]
+    UW2026 --> UWPRO["UwVGrep<br/>formerly<br/>UwView Pro<br/>fast edition<br/>with MCP"]
     UW2026 --> UVD["UwDiff<br/>C# / Avalonia<br/>comparison tool"]
-    UVD --> UVC["UwVCmp<br/>step-up from UwDiff<br/>with MCP"]
+    UVD --> UVC["UwVCmp<br/>step-up from<br/>UwDiff<br/>with MCP"]
 ```
 
 Starting from RunLogger (GPS logging), I built **GeoDiveExa** (C#). I then developed, under contract, a **pedestrian navigation app for the visually impaired** (an iOS app that uses *image recognition* as a substitute for sight and *voice* for control). As an **AI feature study** I prototyped runlogger / RunLoggerSWUI, and applied what I learned to build **JP-GeoConverter Pro / JP-GeoPrism** in Swift, followed by **UwGCnv**, the desktop version of JP-GeoConverter Pro (Windows, macOS, Linux; same calculation core as the iPhone app).

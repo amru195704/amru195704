@@ -126,10 +126,10 @@ flowchart LR
     RL --> GDE["GeoDiveExa<br/>C# / .NET MAUI<br/>RTK-GNSS"]
     GDE --> NAVI["歩行者ナビ<br/>視覚障害者向け<br/>受託・iOS"]
     GDE --> TEST["runlogger<br/>RunLoggerSWUI<br/>AI 機能テスト"]
-    TEST --> SWIFT["JP-GeoConverter Pro<br/>JP-GeoPrism<br/>Swift"]
+    TEST --> SWIFT["JP-GeoConverter<br/>Pro<br/>JP-GeoPrism<br/>Swift"]
     SWIFT --> UGC["UwGCnv<br/>パソコン版<br/>C# / Avalonia<br/>MCP 付き"]
     UW1995["UwView 1995<br/>C++<br/>Vector 公開"] --> UW2026["UwView 2026<br/>C# / Avalonia<br/>全面再構築"]
-    UW2026 --> UWPRO["UwVGrep<br/>旧 UwView Pro<br/>高速版・MCP 付き"]
+    UW2026 --> UWPRO["UwVGrep<br/>旧 UwView Pro<br/>高速版<br/>MCP 付き"]
     UW2026 --> UVD["UwDiff<br/>C# / Avalonia<br/>比較ツール"]
     UVD --> UVC["UwVCmp<br/>UwDiff の上位版<br/>MCP 付き"]
 ```
