@@ -43,6 +43,12 @@ scoop install uwdiff                                                            
 sudo snap install uwdiff                                                             # Linux (Snap Store)
 ```
 
+### Check what fills your disk — UwDChk (macOS)
+
+| App | CLI | What it does | Get it |
+| --- | --- | --- | --- |
+| **[UwDChk](https://tech-en.y42u.net/uwdchk/)** | `udchk` (alias `udc`) | Sorts what fills your Mac's disk into deletable, review, keep and unclassified, with what each item is and what breaks if you delete it. From the second scan it reads only what changed. GUI, CLI and MCP for AI tools (`udchk mcp`, with no tool that deletes) | [Product page](https://tech-en.y42u.net/uwdchk/) · [Polar](https://buy.polar.sh/polar_cl_8frOnMrnqOht96glw92hWeZVQ1hOA9QXSGPTU4YJsuK) (7-day trial) |
+
 ### Surveying and geodesy (iOS)
 
 A family of apps specialized for Japan's geodetic systems, supporting fieldwork and learning in surveying and geodesy.
@@ -131,7 +137,7 @@ flowchart LR
 
 Starting from RunLogger (GPS logging), I built **GeoDiveExa** (C#). I then developed, under contract, a **pedestrian navigation app for the visually impaired** (an iOS app that uses *image recognition* as a substitute for sight and *voice* for control). As an **AI feature study** I prototyped runlogger / RunLoggerSWUI, and applied what I learned to build **JP-GeoConverter Pro / JP-GeoPrism** in Swift, followed by **UwGCnv**, the desktop version of JP-GeoConverter Pro (Windows, macOS, Linux; same calculation core as the iPhone app).
 
-**UwView** has a separate origin: a large text viewer I first wrote in **C++** in 1995 (published on Japan's "Vector" archive), fully rebuilt in **C# / Avalonia** in 2026, and now extended into the high-speed **UwVGrep** (formerly UwView Pro), the sister comparison tool **UwDiff** and its step-up **UwVCmp**.
+**UwView** has a separate origin: a large text viewer I first wrote in **C++** in 1995 (published on Japan's "Vector" archive), fully rebuilt in **C# / Avalonia** in 2026, and now extended into the high-speed **UwVGrep** (formerly UwView Pro), the sister comparison tool **UwDiff** and its step-up **UwVCmp**. In December 2026, after letting an AI clean up my disks, I released **UwDChk** (macOS), a tool for checking what fills a disk.
 
 ---
 

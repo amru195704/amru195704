@@ -44,6 +44,12 @@ scoop install uwdiff                                                            
 sudo snap install uwdiff                                                             # Linux（Snap Store）
 ```
 
+### ディスクを調べる — UwDChk（macOS）
+
+| アプリ | CLI | 内容 | 入手 |
+| --- | --- | --- | --- |
+| **[UwDChk](https://tech.y42u.net/uwdchk/)** | `udchk`（別名 `udc`） | Mac のディスクの大きい物を「削除可能・要確認・消さない・未分類」に分け、何の物か・消すと何が困るかまで出す。2 回目からは変わった所だけ読み直す。画面・CLI・AI から使える MCP（`udchk mcp`。消す道具は無い）付き | [製品ページ](https://tech.y42u.net/uwdchk/) ・ [Polar](https://buy.polar.sh/polar_cl_8frOnMrnqOht96glw92hWeZVQ1hOA9QXSGPTU4YJsuK)（7日間の試用あり） |
+
 ### 測量・測地（iOS）
 
 日本の測地系に特化した、測量・測地の現場と学習を支えるアプリ群です。
@@ -136,7 +142,7 @@ flowchart LR
 
 RunLogger（GPS ログ）を土台に **GeoDiveExa**（C#）を開発。その後、受託で**視覚障害者向けの歩行者ナビ**（目の代わりに *画像認識*、操作は *音声* で行う iOS アプリ）を開発しました。さらに **AI 機能の検証**として runlogger / RunLoggerSWUI を試作し、その知見を活かして Swift で **JP-GeoConverter Pro / JP-GeoPrism** を作り込み、さらに JP-GeoConverter Pro のパソコン版 **UwGCnv**（Windows・macOS・Linux・計算部分は iPhone 版と同じ）を出しました。
 
-**UwView** は源流が異なります。1995 年に **C++** で作った大容量テキストビューア（Vector で公開）を、2026 年に **C# / Avalonia** で全面再構築し、さらに高速版 **UwVGrep**（旧 UwView Pro）、2つのファイルを比べる姉妹ツール **UwDiff** とその上位版 **UwVCmp** へと広げています。
+**UwView** は源流が異なります。1995 年に **C++** で作った大容量テキストビューア（Vector で公開）を、2026 年に **C# / Avalonia** で全面再構築し、さらに高速版 **UwVGrep**（旧 UwView Pro）、2つのファイルを比べる姉妹ツール **UwDiff** とその上位版 **UwVCmp** へと広げています。2026 年 12 月には、AI にディスクの片付けを任せた経験から、ディスクを調べる **UwDChk**（macOS）を出しました。
 
 ---
 
