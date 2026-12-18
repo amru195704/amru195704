@@ -28,10 +28,10 @@
 
 | アプリ | CLI | 内容 | 入手 |
 | --- | --- | --- | --- |
-| **[UwView](https://github.com/amru195704/UwView)** | `uvf` | 巨大なログ・テキストを開いて探すビューア。CLI で探し、`-open` で結果をそのまま画面へ。7 種類の圧縮ファイル（gz・bz2・xz・lzma・zst・lz4・br）や Word・Excel・PDF の中の文字も探せる | [Releases](https://github.com/amru195704/UwView/releases/latest) ・ Homebrew ・ Scoop ・ Snap ・ [ブラウザで試す](https://amru195704.github.io/UwView/) |
-| **[UwVGrep](https://tech.y42u.net/uwvgrep/)**（旧 UwView Pro） | `uvg` | UwView の有料版（旧名 UwView Pro・`uvp` と打っても動く）。索引（`.uwvz`）を保存して、2回目からは一瞬で開き、速く探す。元ファイルを約 1/9 の大きさで保管・閲覧。編集（Edit Upgrade）も。AI から使える MCP（`uvg mcp`）付き | [製品ページ](https://tech.y42u.net/uwvgrep/) ・ [ダウンロード](https://uvp.y42u.net/download/)（7日間の試用あり） |
-| **[UwVCmp](https://tech.y42u.net/uwvcmp/)** | `uvc` | UwDiff の上位版。索引（`.uwvz`）のまま比べ、比較結果を保存して何度も聞ける。AI から使える MCP（`uvc mcp`）付き | [製品ページ](https://tech.y42u.net/uwvcmp/)（7日間の試用あり） |
-| **[UwDiff](https://github.com/amru195704/UwDiff)** | `uvd` | 2つのファイル・2つのフォルダを比べる。テキスト・CSV/TSV/Excel（キー列で照合、行の順番が違ってもよい）・圧縮ファイル・Word/Excel/PDF の文字、文字コードは UTF-8・Shift-JIS・EUC-JP・UTF-16 | [Releases](https://github.com/amru195704/UwDiff/releases/latest) ・ Homebrew ・ Scoop ・ Snap ・ [紹介ページ](https://uvp.y42u.net/uwdiff/) |
+| **[UwView](https://github.com/amru195704/UwView)** | `uvf` | 巨大なログ・テキストを開いて探すビューア。CLI で探し、`-open` で結果をそのまま画面へ。7 種類の圧縮ファイル（gz・bz2・xz・lzma・zst・lz4・br）や Word・Excel・PDF の中の文字も探せる | [ダウンロード](https://tech.y42u.net/download/#uwview) ・ [Releases](https://github.com/amru195704/UwView/releases/latest) ・ Homebrew ・ Scoop ・ Snap ・ [ブラウザで試す](https://amru195704.github.io/UwView/) |
+| **[UwVGrep](https://tech.y42u.net/uwvgrep/)**（旧 UwView Pro） | `uvg` | UwView の有料版（旧名 UwView Pro・`uvp` と打っても動く）。索引（`.uwvz`）を保存して、2回目からは一瞬で開き、速く探す。元ファイルを約 1/9 の大きさで保管・閲覧。編集（Edit Upgrade）も。AI から使える MCP（`uvg mcp`）付き | [ダウンロード](https://tech.y42u.net/download/#uwvgrep) ・ [製品ページ](https://tech.y42u.net/uwvgrep/)（7日間の試用あり） |
+| **[UwVCmp](https://tech.y42u.net/uwvcmp/)** | `uvc` | UwDiff の上位版。索引（`.uwvz`）のまま比べ、比較結果を保存して何度も聞ける。AI から使える MCP（`uvc mcp`）付き | [ダウンロード](https://tech.y42u.net/download/#uwvcmp) ・ [製品ページ](https://tech.y42u.net/uwvcmp/)（7日間の試用あり） |
+| **[UwDiff](https://github.com/amru195704/UwDiff)** | `uvd` | 2つのファイル・2つのフォルダを比べる。テキスト・CSV/TSV/Excel（キー列で照合、行の順番が違ってもよい）・圧縮ファイル・Word/Excel/PDF の文字、文字コードは UTF-8・Shift-JIS・EUC-JP・UTF-16 | [ダウンロード](https://tech.y42u.net/download/#uwdiff) ・ [Releases](https://github.com/amru195704/UwDiff/releases/latest) ・ Homebrew ・ Scoop ・ Snap ・ [紹介ページ](https://uvp.y42u.net/uwdiff/) |
 
 ```bash
 # UwView を入れる（uvf も使えるようになります）
@@ -44,11 +44,11 @@ scoop install uwdiff                                                            
 sudo snap install uwdiff                                                             # Linux（Snap Store）
 ```
 
-### ディスクを調べる — UwDChk（macOS）
+### ディスクを調べる — UwDChk（Windows・macOS・Linux）
 
 | アプリ | CLI | 内容 | 入手 |
 | --- | --- | --- | --- |
-| **[UwDChk](https://tech.y42u.net/uwdchk/)** | `udchk`（別名 `udc`） | Mac のディスクの大きい物を「削除可能・要確認・消さない・未分類」に分け、何の物か・消すと何が困るかまで出す。2 回目からは変わった所だけ読み直す。画面・CLI・AI から使える MCP（`udchk mcp`。消す道具は無い）付き | [製品ページ](https://tech.y42u.net/uwdchk/) ・ [Polar](https://buy.polar.sh/polar_cl_8frOnMrnqOht96glw92hWeZVQ1hOA9QXSGPTU4YJsuK)（7日間の試用あり） |
+| **[UwDChk](https://tech.y42u.net/uwdchk/)** | `udchk`（別名 `udc`） | ディスクの大きい物を「削除可能・要確認・消さない・未分類」に分け、何の物か・消すと何が困るかまで出す。2 回目からは変わった所だけ読み直す。画面・CLI・AI から使える MCP（`udchk mcp`。消す道具は無い）付き | [ダウンロード](https://tech.y42u.net/download/#uwdchk) ・ [製品ページ](https://tech.y42u.net/uwdchk/) ・ [Polar](https://buy.polar.sh/polar_cl_8frOnMrnqOht96glw92hWeZVQ1hOA9QXSGPTU4YJsuK)（7日間の試用あり） |
 
 ### 測量・測地（iOS）
 
@@ -66,7 +66,7 @@ sudo snap install uwdiff                                                        
 
 | アプリ | CLI | 内容 | 入手 |
 | --- | --- | --- | --- |
-| **[UwGCnv](https://tech.y42u.net/uwgcnv/)** | `ugc` | JP-GeoConverter Pro のパソコン版（計算部分は iPhone 版と同じ）。日本の測地系・座標系の変換（18 形式を読み 13 形式に書き出し）、2 点の距離・面積、地点のジオイド高・地震の補正量。画面・CLI・AI から使える MCP（`ugc mcp`）付き | [製品ページ](https://tech.y42u.net/uwgcnv/)（試用あり） |
+| **[UwGCnv](https://tech.y42u.net/uwgcnv/)** | `ugc` | JP-GeoConverter Pro のパソコン版（計算部分は iPhone 版と同じ）。日本の測地系・座標系の変換（18 形式を読み 13 形式に書き出し）、2 点の距離・面積、地点のジオイド高・地震の補正量。画面・CLI・AI から使える MCP（`ugc mcp`）付き | [ダウンロード](https://tech.y42u.net/download/#uwgcnv) ・ [製品ページ](https://tech.y42u.net/uwgcnv/)（試用あり） |
 
 ---
 

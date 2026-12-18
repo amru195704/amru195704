@@ -27,10 +27,10 @@
 
 | App | CLI | What it does | Get it |
 | --- | --- | --- | --- |
-| **[UwView](https://github.com/amru195704/UwView)** | `uvf` | A viewer for opening and searching huge logs and text. Search from the CLI and send the hits straight to the window with `-open`. Also searches inside 7 compression formats (gz, bz2, xz, lzma, zst, lz4, br) and the text of Word, Excel and PDF files | [Releases](https://github.com/amru195704/UwView/releases/latest) · Homebrew · Scoop · Snap · [try it in the browser](https://amru195704.github.io/UwView/) |
-| **[UwVGrep](https://uvp.y42u.net/en/pro-en/)** (formerly UwView Pro) | `uvg` | The paid edition of UwView (formerly UwView Pro; `uvp` still works). It saves an index (`.uwvz`), so from the second time on files open instantly and searches are faster; keep originals at about 1/9 the size and still read them. Editing via the Edit Upgrade. With MCP for AI tools (`uvg mcp`) | [Product page](https://uvp.y42u.net/en/pro-en/) · [Download](https://uvp.y42u.net/en/download-en/) (7-day trial) |
-| **[UwVCmp](https://tech.y42u.net/uwvcmp/)** | `uvc` | The step up from UwDiff: compares indexes (`.uwvz`) as they are and saves the result so you can ask it again and again. With MCP for AI tools (`uvc mcp`) | [Product page](https://tech.y42u.net/uwvcmp/) (Japanese; 7-day trial) |
-| **[UwDiff](https://github.com/amru195704/UwDiff)** | `uvd` | Compares two files or two folders: text, CSV/TSV/Excel matched by key columns (row order may differ), compressed files, and the text of Word/Excel/PDF; UTF-8, Shift-JIS, EUC-JP and UTF-16 | [Releases](https://github.com/amru195704/UwDiff/releases/latest) · Homebrew · Scoop · Snap · [Overview](https://uvp.y42u.net/en/uwdiff-en/) |
+| **[UwView](https://github.com/amru195704/UwView)** | `uvf` | A viewer for opening and searching huge logs and text. Search from the CLI and send the hits straight to the window with `-open`. Also searches inside 7 compression formats (gz, bz2, xz, lzma, zst, lz4, br) and the text of Word, Excel and PDF files | [Download](https://uvp.y42u.net/en/uw-downloads-en/#uwview) · [Releases](https://github.com/amru195704/UwView/releases/latest) · Homebrew · Scoop · Snap · [try it in the browser](https://amru195704.github.io/UwView/) |
+| **[UwVGrep](https://tech-en.y42u.net/uwvgrep/)** (formerly UwView Pro) | `uvg` | The paid edition of UwView (formerly UwView Pro; `uvp` still works). It saves an index (`.uwvz`), so from the second time on files open instantly and searches are faster; keep originals at about 1/9 the size and still read them. Editing via the Edit Upgrade. With MCP for AI tools (`uvg mcp`) | [Download](https://uvp.y42u.net/en/uw-downloads-en/#uwvgrep) · [Product page](https://tech-en.y42u.net/uwvgrep/) (7-day trial) |
+| **[UwVCmp](https://tech-en.y42u.net/uwvcmp/)** | `uvc` | The step up from UwDiff: compares indexes (`.uwvz`) as they are and saves the result so you can ask it again and again. With MCP for AI tools (`uvc mcp`) | [Download](https://uvp.y42u.net/en/uw-downloads-en/#uwvcmp) · [Product page](https://tech-en.y42u.net/uwvcmp/) (7-day trial) |
+| **[UwDiff](https://github.com/amru195704/UwDiff)** | `uvd` | Compares two files or two folders: text, CSV/TSV/Excel matched by key columns (row order may differ), compressed files, and the text of Word/Excel/PDF; UTF-8, Shift-JIS, EUC-JP and UTF-16 | [Download](https://uvp.y42u.net/en/uw-downloads-en/#uwdiff) · [Releases](https://github.com/amru195704/UwDiff/releases/latest) · Homebrew · Scoop · Snap · [Overview](https://uvp.y42u.net/en/uwdiff-en/) |
 
 ```bash
 # Install UwView (this also gives you the uvf command)
@@ -43,11 +43,11 @@ scoop install uwdiff                                                            
 sudo snap install uwdiff                                                             # Linux (Snap Store)
 ```
 
-### Check what fills your disk — UwDChk (macOS)
+### Check what fills your disk — UwDChk (Windows, macOS and Linux)
 
 | App | CLI | What it does | Get it |
 | --- | --- | --- | --- |
-| **[UwDChk](https://tech-en.y42u.net/uwdchk/)** | `udchk` (alias `udc`) | Sorts what fills your Mac's disk into deletable, review, keep and unclassified, with what each item is and what breaks if you delete it. From the second scan it reads only what changed. GUI, CLI and MCP for AI tools (`udchk mcp`, with no tool that deletes) | [Product page](https://tech-en.y42u.net/uwdchk/) · [Polar](https://buy.polar.sh/polar_cl_8frOnMrnqOht96glw92hWeZVQ1hOA9QXSGPTU4YJsuK) (7-day trial) |
+| **[UwDChk](https://tech-en.y42u.net/uwdchk/)** | `udchk` (alias `udc`) | Sorts what fills your disk into deletable, review, keep and unclassified, with what each item is and what breaks if you delete it. From the second scan it reads only what changed. GUI, CLI and MCP for AI tools (`udchk mcp`, with no tool that deletes) | [Download](https://uvp.y42u.net/en/uw-downloads-en/#uwdchk) · [Product page](https://tech-en.y42u.net/uwdchk/) · [Polar](https://buy.polar.sh/polar_cl_8frOnMrnqOht96glw92hWeZVQ1hOA9QXSGPTU4YJsuK) (7-day trial) |
 
 ### Surveying and geodesy (iOS)
 
@@ -65,7 +65,7 @@ A family of apps specialized for Japan's geodetic systems, supporting fieldwork 
 
 | App | CLI | What it does | Get it |
 | --- | --- | --- | --- |
-| **[UwGCnv](https://tech.y42u.net/uwgcnv/)** | `ugc` | The desktop version of JP-GeoConverter Pro (same calculation core as the iPhone app). Converts Japanese datums and coordinate systems (reads 18 file formats, writes 13), measures distances and areas, and looks up the geoid height and earthquake corrections at a point. GUI, CLI and MCP for AI tools (`ugc mcp`) | [Product page](https://tech.y42u.net/uwgcnv/) (Japanese; trial available) |
+| **[UwGCnv](https://tech.y42u.net/uwgcnv/)** | `ugc` | The desktop version of JP-GeoConverter Pro (same calculation core as the iPhone app). Converts Japanese datums and coordinate systems (reads 18 file formats, writes 13), measures distances and areas, and looks up the geoid height and earthquake corrections at a point. GUI, CLI and MCP for AI tools (`ugc mcp`) | [Download](https://uvp.y42u.net/en/uw-downloads-en/#uwgcnv) · [Product page](https://tech.y42u.net/uwgcnv/) (Japanese; trial available) |
 
 ---
 
